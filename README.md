@@ -78,5 +78,8 @@ Data cleaning, data modeling, DAX measures, KPI design, dashboard design and bus
 ## 👤 Author
 
 Saurabh Patil
-LinkedIn: [profile link]
+
+LinkedIn:https://www.linkedin.com/in/saurabh-patil-0470843b1
+
 Email: srp8144@gmail.com
+
