@@ -81,5 +81,7 @@ Saurabh Patil
 
 LinkedIn:https://www.linkedin.com/in/saurabh-patil-0470843b1
 
+LinkedIn Post : https://www.linkedin.com/posts/saurabh-patil-0470843b1_powerbi-dataanalytics-datavisualization-activity-7537836424180649984-CeBN?utm_source=li_share&utm_content=feedcontent&utm_medium=g_dt_web&utm_campaign=copy
+
 Email: srp8144@gmail.com
 
